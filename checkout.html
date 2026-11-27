@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure Checkout | LUXORA 28</title>
+  <meta name="description" content="LUXORA 28 — premium wristwatches for men and women in Nigeria. Timeless elegance.">
+  <meta property="og:title" content="Secure Checkout | LUXORA 28">
+  <meta property="og:description" content="LUXORA 28 — premium wristwatches for men and women in Nigeria. Timeless elegance.">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+<main>
+<section class="page-head"><div class="container"><span class="eyebrow">Secure Checkout</span><h1>Checkout</h1></div></section>
+<section class="page-body"><div class="container" id="coWrap">
+<form id="coForm" class="co-grid" novalidate>
+  <div>
+    <div class="panel"><h2>Delivery Details</h2><div class="fields">
+      <label class="field full">Full name *<input name="name" required autocomplete="name"></label>
+      <label class="field">Email address *<input name="email" type="email" required autocomplete="email"></label>
+      <label class="field">Phone number *<input name="phone" type="tel" required pattern="[+0-9 ]{10,16}" autocomplete="tel" placeholder="080..."></label>
+      <label class="field">WhatsApp number (if different)<input name="whatsapp" type="tel" pattern="[+0-9 ]{10,16}"></label>
+      <label class="field">Postal code<input name="postal"></label>
+      <label class="field full">Delivery address *<input name="address" required autocomplete="street-address"></label>
+      <label class="field">City *<input name="city" required></label>
+      <label class="field">State *<select name="state" id="state" required></select></label>
+      <label class="field full">Delivery instructions<textarea name="notes" rows="3"></textarea></label>
+    </div></div>
+    <div class="panel"><h2>Payment Method</h2>
+      <label class="pay-opt"><input type="radio" name="pay" value="transfer" checked><span><strong>OPay Bank Transfer</strong><span class="muted">Transfer the exact amount, then submit your order.</span></span></label>
+      <div class="bank-box" id="bankBox">
+        <p class="muted-light">Amount to transfer</p><p class="amt" data-amount></p>
+        <dl><div><dt>Bank</dt><dd id="bankName"></dd></div><div><dt>Account name</dt><dd id="accName"></dd></div><div><dt>Account number</dt><dd id="accNo"></dd></div><div><dt>Order reference</dt><dd id="orderRef"></dd></div></dl>
+        <button type="button" class="btn btn-gold" id="copyAcc">Copy Account Number</button>
+        <p class="muted-light" style="margin-top:12px">Please use your order reference as the transfer narration.</p>
+      </div>
+      <label class="field full" style="margin-bottom:16px">Transfer reference or sender name *<input name="transferRef" id="transferRef" placeholder="e.g. session ID or name on the account you paid from"></label>
+      <label class="pay-opt"><input type="radio" name="pay" value="card"><span><strong>Debit / Credit Card (Paystack)</strong><span class="muted">Coming soon.</span></span></label>
+      <div id="cardBox" hidden><p class="note">Card payments are being set up. Please use OPay bank transfer for now.</p></div>
+      <p class="note">Your payment will show as <strong>Pending Verification</strong> until we confirm it. Orders are processed only after payment is confirmed.</p>
+    </div>
+  </div>
+  <aside class="summary"><h3>Order Summary</h3><div id="coSummary" style="display:flex;flex-direction:column;gap:10px"></div>
+    <button class="btn btn-primary btn-block" type="submit">Place Order</button>
+    <a class="btn btn-ghost btn-block" href="cart.html">Back to Cart</a></aside>
+</form></div></section>
+</main>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
